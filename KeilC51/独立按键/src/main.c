@@ -9,6 +9,10 @@ typedef unsigned int u16;
 #define K4 P3_3
 
 #define LED1 P2_0
+#define LED2 P2_1
+#define LED3 P2_2
+#define LED4 P2_3
+
 
 #define KEY1_PRESS 1
 #define KEY2_PRESS 2
@@ -63,6 +67,18 @@ void main()
         if(key==KEY1_PRESS)
         {
             LED1=!LED1;
+        }
+        else if(key==KEY2_PRESS)
+        {
+            LED2=!LED2;
+        }
+        else if(key==KEY3_PRESS)
+        {
+            LED3=!LED3;
+        }
+        else if(key==KEY4_PRESS)
+        {
+            LED4=!LED4;
         }
     }
 }
