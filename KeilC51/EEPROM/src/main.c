@@ -36,7 +36,7 @@ void main()
         }
         save_buf[0]=save_value/100;
         save_buf[1]=save_value%100/10;
-        save_buf[2]=save_value%100/10;
+        save_buf[2]=save_value%10;
         smg_display(save_buf,6);
     }
 }
