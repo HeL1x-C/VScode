@@ -5,7 +5,7 @@ __code const u8 gsmg_code[16] = {
     0x7f, 0x6f, 0x77, 0x7c, 0x39, 0x5e, 0x79, 0x71
 };
 
-void smg_display(u8 dat[],u8 pos)
+void led_display(u8 dat[],u8 pos)
 {
     u8 i = 0;
     u8 pos_temp=pos-1;
@@ -23,8 +23,8 @@ void smg_display(u8 dat[],u8 pos)
             case 7: LSC=0; LSB=0; LSA=0; break;
         }
 
-        SMG_A_DP_PORT = dat[i-pos_temp];
+        LED_A_DP_PORT = dat[i-pos_temp];
         delay_10us(100);
-        SMG_A_DP_PORT = 0x00;
+        LED_A_DP_PORT = 0x00;
     }
 }
