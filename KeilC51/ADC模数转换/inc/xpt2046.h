@@ -9,7 +9,7 @@
 #define DIN     P3_4
 
 void xpt2046_write_data(u8 dat);
-u16 xpt2046_read_data(void);
+u16 xpt2046_read_data(u8 cmd);
 
 
 

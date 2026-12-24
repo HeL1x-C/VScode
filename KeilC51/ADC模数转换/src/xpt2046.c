@@ -17,10 +17,13 @@ void xpt2046_write_data(u8 dat)
     }
 }
 
-u16 xpt2046_read_data(void)
+u16 xpt2046_read_data(u8 cmd)
 {
     u8 i=0;
     u16 dat=0;
+
+    CS=0;
+    xpt2046_write_data(cmd);
 
     CLK=0;
     _nop_();
