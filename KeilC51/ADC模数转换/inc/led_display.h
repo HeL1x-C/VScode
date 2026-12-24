@@ -9,6 +9,6 @@
 #define LSB P2_3
 #define LSC P2_4
 
-extern __code const u8 gsmg_code[16];
+extern __code const u8 gled_code[16];
 void led_display(u8 dat[],u8 pos);
 #endif
